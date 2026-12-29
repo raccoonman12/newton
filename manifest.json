@@ -1,0 +1,26 @@
+{
+  "name": "抜毛処 de ニュートン算",
+  "short_name": "抜毛処",
+  "description": "「生える毛 vs 抜く毛」で中学受験のニュートン算を完全攻略する江戸浮世絵×算数ゲーム",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1b4332",
+  "theme_color": "#1b4332",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
